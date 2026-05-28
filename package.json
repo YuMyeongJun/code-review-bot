@@ -1,0 +1,23 @@
+{
+  "name": "code-review-bot",
+  "version": "1.0.0",
+  "description": "GitHub Action based AI code review bot for pull requests",
+  "type": "module",
+  "scripts": {
+    "review": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@octokit/rest": "^21.1.1",
+    "openai": "^4.104.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
